@@ -5,3 +5,4 @@
 ## Contents
 * [Creature](https://github.com/R-Evolution-Simulator/R-Evolution_Simulator/wiki/Creature)
 * [Chunk](https://github.com/R-Evolution-Simulator/r-evolution-simulator.github.io/wiki/Chunk)
+* [Tick](https://github.com/R-Evolution-Simulator/r-evolution-simulator.github.io/wiki/Tick)
